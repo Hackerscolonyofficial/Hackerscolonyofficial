@@ -20,9 +20,8 @@
 
 #### 📫 How to reach me **hackerscolonynew@gmail.com**
 
-#### 🤵🏼‍♂️ Join our WhatsApp https://chat.whatsapp.com/IWdwJxRjt260h9ax94AGNN
-
-#### 🎞️ Join our Instagram for Hacking Videos https://www.instagram.com/hackers_colony_official?igsh=MWkxdzNia2IxeTNwZw==
+#### 🤵🏼‍♂️ Join our WhatsApp https://chat.whatsapp.com/LfK4CWnsK6m1uOMTJaolRt
+#### 🎞️ Join our Instagram for Hacking Videos https://www.instagram.com/hackerscolonyofficial?stkn=YTlsNjVrdnV1Z2dv
 
 #### ⚡ Fun fact **Hacking is not a crime!!**  
 
